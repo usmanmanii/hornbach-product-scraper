@@ -88,5 +88,4 @@ test-results/
 *.tar.gz
 *.tmp
 *.bak
-config.bat
 node_modules
